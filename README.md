@@ -33,5 +33,5 @@ so phones can install the update over the old version and keep their hikes.
 
 ## Fonts
 
-Inter and Space Grotesk, under the SIL Open Font License (see
+Overpass and Source Serif 4, under the SIL Open Font License (see
 `assets/fonts/`).
