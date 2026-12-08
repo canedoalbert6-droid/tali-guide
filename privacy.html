@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALI Guide Privacy</title>
+<meta name="description" content="Privacy policy of the TALI Guide app: everything stays on the guide's phone.">
+<meta name="theme-color" content="#0e2b27">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<!-- Same text as the app's Settings > Privacy screen (lib/ui/settings/privacy_screen.dart)
+     and docs/privacy-policy.html in the app repo; only the contact line differs. -->
+<header class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="34" height="34">TALI Guide</a>
+      <ul>
+        <li><a href="./#features">Features</a></li>
+        <li><a href="./#how">How it works</a></li>
+        <li><a href="./#install">Install</a></li>
+        <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+<h1>TALI Guide privacy policy</h1>
+<p class="date">Last updated December 8, 2026</p>
+
+<h2>In short</h2>
+<p>TALI Guide works without internet. Everything it records stays on your phone. It has no internet permission, no ads, no analytics and no accounts on any server. Nothing is uploaded, sold or shared, unless you yourself export or share a hike.</p>
+
+<h2>What TALI Guide stores on your phone</h2>
+<ul>
+<li>Your guide account: name, username, and a scrambled (hashed) form of your PIN. The PIN itself is never stored.</li>
+<li>Your hikes: name, trail, dates and settings.</li>
+<li>Each climber you register: name, tracker ID, optional emergency contact, and the time you recorded their consent.</li>
+<li>What the climbers' trackers send during a hike: position, altitude, battery, and SOS, missing and low-battery events, with times.</li>
+<li>A log of the Bluetooth packets received during a hike.</li>
+<li>Imported offline map files.</li>
+</ul>
+
+<h2>Permissions and why</h2>
+<ul>
+<li>Nearby devices (Bluetooth): to receive the trackers' signals, and to send "help is coming" to a tracker after an SOS.</li>
+<li>Location: Android requires it for Bluetooth scanning; TALI also uses your position to show how far each climber is. Your own position is not recorded.</li>
+<li>Notifications and full-screen alerts: the SOS alarm and missing-climber alerts.</li>
+<li>Camera: only to read QR codes (tracker stickers, a shared hike). No photos are taken or stored.</li>
+<li>Foreground service, wake lock and battery exemption: to keep listening with the screen off during a hike.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>TALI Guide never sends data anywhere by itself. Data leaves your phone only when you choose to: by exporting a hike report (PDF, GPX or CSV) with Android's share button, or by showing a hike's QR code to a sweep guide. Share these only with people who need them, such as the park office or rescuers.</p>
+
+<h2>Climbers' consent</h2>
+<p>Before registering a climber, the guide confirms that the climber was told their tracker's location is recorded only during the hike, only for their safety, and that it stays on the guide's phone (Data Privacy Act of 2012, Republic Act 10173).</p>
+
+<h2>How long data is kept, and deleting it</h2>
+<ul>
+<li>Data stays until you delete it.</li>
+<li>Delete a hike: open it and tap the delete button. Its climbers, routes and events are removed.</li>
+<li>Settings → "Delete finished hikes after 30 days" does this automatically.</li>
+<li>Settings → "Delete my account" removes your account and all your hikes.</li>
+<li>Uninstalling TALI Guide removes everything.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Tracker messages are encrypted (AES-128). Your PIN is stored only as a salted PBKDF2 hash. All trackers and copies of the app share one encryption key, so someone who extracts it could read tracker messages nearby; keep this in mind on busy trails.</p>
+
+<h2>Children</h2>
+<p>TALI Guide is for tour guides. It is not directed at children under 13.</p>
+
+<h2>This website</h2>
+<p>This website sets no cookies and has no analytics. To show the newest version number, your browser asks GitHub for the latest release; GitHub hosts this site and the app download (see GitHub's privacy statement).</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data: open an issue at <a href="https://github.com/canedoalbert6-droid/tali-guide/issues">github.com/canedoalbert6-droid/tali-guide/issues</a>. This policy may be updated; the date above shows the latest version.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b style="color:var(--hero-ink)">TALI</b>: Bluetooth and GPS-Based Mountain Climber Tracking for Tour Guides. A BSIT capstone project.</p>
+    <div class="links"><a href="./">Home</a><a href="https://github.com/canedoalbert6-droid/tali-guide/releases">Releases</a></div>
+  </div>
+</footer>
+</body>
+</html>
