@@ -33,5 +33,4 @@ so phones can install the update over the old version and keep their hikes.
 
 ## Fonts
 
-Overpass and Source Serif 4, under the SIL Open Font License (see
-`assets/fonts/`).
+Archivo, under the SIL Open Font License (see `assets/fonts/`).
