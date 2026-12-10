@@ -25,7 +25,7 @@ source code is kept private.
    ```
 
 The website updates by itself: the download button always gets the newest
-release, and the version, size, date and "What's new" list are read from
+release, and the version, size and "What's new" list are read from
 it. Write the notes as `- ` lines; they become the "What's new" list.
 
 Always sign with the same key (the app project's `android/key.properties`),

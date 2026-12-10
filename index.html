@@ -222,7 +222,7 @@
 </footer>
 
 <script>
-// The newest release's version, size, date and notes, read from GitHub.
+// The newest release's version, size and notes, read from GitHub.
 // Without it the page still works: the button always downloads the latest.
 (function () {
   fetch("https://api.github.com/repos/canedoalbert6-droid/tali-guide/releases/latest",
@@ -234,10 +234,6 @@
       var apk = (rel.assets || []).filter(function (a) { return /\.apk$/i.test(a.name); })[0];
       var text = "Version " + version;
       if (apk) text += ", " + Math.round(apk.size / 1048576) + " MB";
-      if (rel.published_at) {
-        text += ", released " + new Date(rel.published_at).toLocaleDateString(undefined,
-          { year: "numeric", month: "long", day: "numeric" });
-      }
       document.getElementById("release").textContent = text + ". For Android 8 or newer. Free.";
       document.getElementById("new-version").textContent = version;
       var items = String(rel.body || "").split(/\r?\n/)
