@@ -160,3 +160,25 @@ h3 { font-weight: 800; font-size: 20px; line-height: 1.25; }
 .doc h2 { font-size: 22px; margin-top: 36px; }
 .doc p, .doc ul { max-width: 36em; color: var(--ink-soft); margin-top: 10px; }
 .doc ul { padding-left: 22px; display: grid; gap: 6px; }
+
+/* ---------- offline map files ---------- */
+.mapfiles { list-style: none; padding: 0; margin-top: 36px; display: grid; gap: 36px 28px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.mapfile { display: flex; flex-direction: column; }
+.mapfile img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; border: 1px solid var(--rule); background: var(--rule); }
+.mapfile h3 { margin-top: 14px; font-size: 19px; }
+.mapfile .where { font: italic 400 17px "Source Serif 4", Georgia, serif; color: var(--ink-soft); margin-top: 2px; }
+.mapfile .meta { font-size: 15px; color: var(--ink-soft); margin-top: 6px; }
+.get-map {
+  margin-top: 12px; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px;
+  border: 2px solid var(--moss); border-radius: 10px; color: var(--moss); font-weight: 800; font-size: 16px; text-decoration: none;
+}
+.get-map:hover { background: var(--moss); color: var(--button-ink); }
+.maps .small { max-width: 44em; margin-top: 32px; }
+/* On a phone: a compact list, small preview beside the text. */
+@media (max-width: 599px) {
+  .mapfiles { grid-template-columns: 1fr; gap: 24px; }
+  .mapfile { display: grid; grid-template-columns: 104px 1fr; column-gap: 16px; align-items: start; }
+  .mapfile img { grid-row: 1 / span 4; }
+  .mapfile h3 { margin-top: 0; font-size: 18px; }
+  .mapfile .get-map { margin-top: 8px; justify-self: start; }
+}
